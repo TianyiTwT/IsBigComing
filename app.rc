@@ -1,0 +1,20 @@
+#pragma code_page(65001)
+1 ICON "whale.ico"
+1 24 "app.manifest"
+
+201 DIALOGEX 0, 0, 250, 151
+STYLE 0x80C800C8
+CAPTION "检查间隔"
+FONT 9, "Microsoft YaHei UI", 400, 0, 134
+BEGIN
+    LTEXT "模型列表", -1, 14, 16, 63, 12
+    EDITTEXT 101, 85, 13, 76, 16, 0x2080
+    COMBOBOX 102, 168, 13, 68, 74, 0x00210003
+    LTEXT "后端指纹", -1, 14, 43, 63, 12
+    EDITTEXT 103, 85, 40, 76, 16, 0x2080
+    COMBOBOX 104, 168, 40, 68, 74, 0x00210003
+    LTEXT "可输入 1–9999 的整数，从上次请求完成后计时。", -1, 14, 66, 224, 13
+    LTEXT "指纹查询按量计费，间隔越短，费用越高。\n保存间隔不会开启自动付费查询。", -1, 14, 83, 224, 29
+    DEFPUSHBUTTON "保存", 1, 116, 120, 57, 19
+    PUSHBUTTON "取消", 2, 179, 120, 57, 19
+END

@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.exe
+*.pdb
+.env*
+settings.ini
+fingerprints.tsv
