@@ -1,8 +1,8 @@
-# 大的来了吗
+# IsBigComing · 大的来了吗
 
 一只住在 Windows 托盘里的小鲸鱼，帮你盯着 DeepSeek 模型列表。它会检查 Flash 徽标和展示名的变化，发现目标 Pro 版本时发出通知。还可以手动或定时查询后端指纹。
 
-**[下载 Windows x64 单文件程序](https://github.com/TianyiTwT/DaDeLaiLeMa/releases/latest)** · [发布记录与校验值](https://github.com/TianyiTwT/DaDeLaiLeMa/releases)
+**[下载 Windows x64 单文件程序](https://github.com/TianyiTwT/IsBigComing/releases/latest/download/IsBigComing.exe)** · [发布记录与校验值](https://github.com/TianyiTwT/IsBigComing/releases)
 
 v0.1.0 的 EXE 为 82 KiB（83,968 字节）。用 C# 和 NativeAOT 编译，界面由 Win32 和 GDI 绘制，网络请求使用 WinHTTP。无需另装 .NET，双击即可启动。使用 Windows 10 1703 或更新版本的桌面 API。
 
